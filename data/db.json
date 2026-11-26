@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "readOnly": true
+  },
+  "items": [
+    {
+      "id": 1,
+      "name": "Wireless Mechanical Keyboard",
+      "category": "hardware",
+      "priceUsd": 89.0,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "USB-C Docking Hub",
+      "category": "accessories",
+      "priceUsd": 45.5,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Monitor Light Bar",
+      "category": "desk",
+      "priceUsd": 54.0,
+      "inStock": false
+    }
+  ]
+}
